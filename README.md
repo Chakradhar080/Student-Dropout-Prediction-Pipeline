@@ -223,17 +223,3 @@ python -m pytest tests/
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
-## 📝 License
-
-This project is open source and available under the MIT License.
-
-## 🆘 Support
-
-If you encounter any issues:
-1. Check that all required Python packages are installed
-2. Ensure the API server is running before using the frontend
-3. Verify that required ports (8000 for API, 8501 for Streamlit) are not in use
-4. Review the logs for any error messages
-
-For additional support, feel free to open an issue in the repository.
